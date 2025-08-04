@@ -55,3 +55,5 @@ No credentials are saved, logged, or transmitted.
 - Breach detection included using offline password list
 - Tool educates users on password complexity and safety
 
+NOTE
+This project is developed exclusively with the Streamlit library, and it is intended to be used through the Streamlit interface, either locally
